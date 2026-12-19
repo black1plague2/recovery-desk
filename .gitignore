@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+*.log
+coverage/
+__pycache__/
+.venv/
+!.env.example
+brain/*.sqlite3
+*.sqlite3
+

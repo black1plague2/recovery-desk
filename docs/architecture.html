@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:1600px;height:900px;background:#f6f3ec;color:#16302b;font-family:"Segoe UI",sans-serif;padding:52px 60px;position:relative}
+h1{font-size:44px;font-weight:700}.sub{font-size:23px;color:#4c625d;margin-top:6px}
+.box{position:absolute;background:#fff;border:2px solid #16302b;border-radius:14px;padding:20px 22px}
+.box h2{font-size:25px;margin-bottom:8px}.box p{font-size:19px;line-height:1.4;color:#35504a}
+.k{background:#e3f0ea}.b{background:#16302b}.b h2,.b p{color:#f6f3ec}.off{border-style:dashed;background:#f6f3ec}
+svg{position:absolute;left:0;top:0}.t{font-size:18px;fill:#35504a;font-family:"Segoe UI",sans-serif}
+.key{position:absolute;left:60px;bottom:40px;font-size:19px;color:#35504a}
+</style></head><body>
+<h1>Recovery Desk</h1><div class="sub">Kipps.AI talks to the family. Clinic Brain decides. A nurse takes over.</div>
+<svg width="1600" height="900"><defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8z" fill="#16302b"/></marker></defs>
+<g stroke="#16302b" stroke-width="3" fill="none" marker-end="url(#m)" marker-start="none">
+<path d="M330 290 H440"/><path d="M440 340 H330"/><path d="M810 290 H970"/><path d="M970 340 H810"/>
+<path d="M1245 440 V560"/>
+<path d="M1060 440 V500 H620 V560"/><path d="M440 660 H195 V440"/><path d="M820 660 H970"/></g>
+<text class="t" x="858" y="275">facts</text><text class="t" x="843" y="370">fixed reply</text>
+<text class="t" x="1260" y="505">stage, tags, summary</text><text class="t" x="640" y="490">a timer finds who is due a call</text><text class="t" x="215" y="690">Hindi call</text><text class="t" x="835" y="645">nurse says yes</text></svg>
+<div class="box" style="left:60px;top:200px;width:270px;height:240px"><h2>Family</h2><p>WhatsApp text in Hindi or English. Phone calls in Hindi</p></div>
+<div class="box k" style="left:440px;top:200px;width:370px;height:240px"><h2>Kipps WhatsApp agent</h2><p>Understands the message, answers care questions only from the clinic sheet in the Kipps knowledge base</p></div>
+<div class="box b" style="left:970px;top:200px;width:570px;height:240px"><h2>Clinic Brain on Google Cloud Run</h2><p>Fixed urgency rules &middot; care stages<br>Fixed safety messages in English and Hindi<br>Five line nurse summary<br>Watch for families who go quiet</p></div>
+<div class="box k" style="left:440px;top:560px;width:380px;height:200px"><h2>Kipps voice agents</h2><p>Check in call to a quiet family. Call to the nurse when an urgent case waits 5 minutes. Both start by themselves.</p></div>
+<div class="box k" style="left:970px;top:560px;width:570px;height:200px"><h2>Kipps Contacts and the nurse page</h2><p>One contact per patient with stage, urgency, tags and summary. The nurse page lists urgent cases first.</p></div>
+<div class="key">Every line has run live. Nurse calls go out from 9 am to 8 pm, family check in calls from 1 pm to 8 pm.</div>
+</body></html>
